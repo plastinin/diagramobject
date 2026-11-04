@@ -53,6 +53,7 @@ sequenceDiagram
 - [Генерация UML диаграмм на основании текстового описания](https://infostart.ru/public/1513591/)
 - [Библиотека Дмитрия Овчаренко: 1ce-icons-for-plantuml](https://github.com/ovcharenko-di/1ce-icons-for-plantuml)
 - [Расширенная версия библиотеки: 1ce-icons-for-plantuml](https://github.com/plastinin/1ce-icons-for-plantuml)
+- [Схема объектов 1С (PlantUML) - 04.06.2026](https://infostart.ru/1c/tools/2192753/)
 
 ## Развитие
 
